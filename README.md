@@ -1,7 +1,9 @@
 # CS-230 Operating Platforms
 
 GameRoom Management Application
+
 Overview
+
 The GameRoom Management Application was developed as part of CS-230 at Southern New Hampshire University.
 
 This project demonstrates object-oriented programming principles and software design patterns through a game management system that supports games, teams, and players using unique identifiers.
