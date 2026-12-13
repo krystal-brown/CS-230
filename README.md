@@ -1,26 +1,50 @@
 # CS-230 Operating Platforms
-## Module Eight Journal Reflection
 
-Summary of the Client and Requirements
+GameRoom Management Application
+Overview
+The GameRoom Management Application was developed as part of CS-230 at Southern New Hampshire University.
 
-The client, The Gaming Room, wanted to expand their existing Android game, Draw it or Lose It, into a web-based application that supports multiple platforms. Their requirements included multi-team gameplay, unique player and team names, multiple simultaneous game instances, and a scalable architecture that could run on Windows, macOS, Linux, and mobile environments. They needed a design that ensured consistency, concurrency control, and efficient resource management. 
+This project demonstrates object-oriented programming principles and software design patterns through a game management system that supports games, teams, and players using unique identifiers.
 
-What I Did Well
+Features
+Create and manage games
+Create and manage teams
+Create and manage players
+Generate unique IDs for entities
+Prevent duplicate game names
+Centralized game management
+Technologies Used
+Java
+Object-Oriented Programming (OOP)
+Singleton Design Pattern
+Project Structure
+src/
 
-I did particularly well in organizing the design document clearly and logically. Each section flowed naturally, and I explained technical decisions in a way that both developers and non-technical stakeholders could understand. My evaluation of platforms and architectural choices was especially strong because I backed up each recommendation with reasoning tied directly to the client's needs. 
+Entity.java
+Game.java
+GameService.java
+Player.java
+Team.java
+ProgramDriver.java
+SingletonTester.java
+Key Concepts Demonstrated
+Inheritance
+The abstract Entity class provides common attributes and behavior that can be shared by other classes in the application.
 
-What Helped Me When Developing the Code
+Encapsulation
+Each class manages its own data through methods and controlled access to attributes.
 
-Working through the design document first made the coding process much easier. Defining requirements, constraints, and architecture ahead of time gave me a clear mental model of how the system should behave. Understanding the relationships between classes and why certain patterns (like the Singleton Pattern for game instance control) were necessary helped me write cleaner, more intentional code. 
+Singleton Pattern
+GameService uses the Singleton design pattern to ensure there is only one instance responsible for managing game data.
 
-What I Would Revise
+Learning Outcomes
+This project strengthened my understanding of:
 
-If I were to revise one part of the document, I would expand the Domain Model section. Adding a more detailed UML diagram or clarifying the interactions between services and game objects would make the design even stronger. I would also refine some of the descriptions to better illustrate how the system handles concurrency and state management.
-
-Interpreting and Implementing User needs
-
-I interpreted the user's needs by focusing on scalability, cross-platform compatibility, and ease of future expansion. The Gaming Room wanted a system that could grow without major redesigns, so I made sure the architecture was modular and flexible. Considering user needs is essential because the design must solve real problems, not just look technically impressive. A good design anticipates future changes and prevents unnecessary complexity later. 
-
-My Approach to Designing Software
-
-I approached the design by breaking down the problem into structured sections: requirements, constraints, architecture, evaluation, and recommendations. I relied on object-oriented principles, design patterns, and early architectural planning to keep the system organized and maintainable. In future projects, I would continue using techniques like UML modeling, platform evaluation, and interactive refinement to analyze and design similar applications. Starting with a strong design foundation always leads to better coding. 
+Object-oriented design
+Inheritance
+Encapsulation
+Design patterns
+Java application development
+Software architecture
+Author
+Krystal Brown Computer Science Student Southern New Hampshire University
